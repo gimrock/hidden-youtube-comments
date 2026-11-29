@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hidden Replies &amp; Comments Tree for YouTube</title>
+  <link rel="icon" type="image/png" href="images/icon128.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="images/icon128.png" alt="Logo" />
+        <span>Hidden Replies &amp; Comments Tree for YouTube</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="privacy.html" class="active" data-i18n="navPrivacy">Privacy Policy</a>
+        <a href="donate.html" data-i18n="navDonate">Donate</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-wrap">
+      <h1 data-i18n="privTitle">Privacy Policy</h1>
+      <div class="doc-meta" data-i18n="privUpdated">Last updated: November 29, 2026</div>
+
+      <p data-i18n="privIntro">
+        Hidden Replies &amp; Comments Tree for YouTube (“the Extension”) respects your privacy. This Privacy Policy explains how the Extension handles data.
+      </p>
+
+      <h2 data-i18n="privH1">1. No Collection or Transmission of Personal Data</h2>
+      <p data-i18n="privP1">
+        The Extension does not collect, store on external servers, sell, or share any personal information, browsing history, YouTube credentials, or comment content. There is no external backend server operated by the developer, and the Extension contains no third-party analytics or advertising trackers.
+      </p>
+
+      <h2 data-i18n="privH2">2. How the Extension Communicates with YouTube</h2>
+      <p data-i18n="privP2">
+        All comment retrieval runs strictly locally inside your browser only when you explicitly request a comment thread (by clicking “All replies” on a comment or submitting a comment URL in the Extension tab). Requests are sent directly from your browser to https://www.youtube.com/ using your browser's own session. Neither your session data nor fetched comments are ever transmitted to any third party.
+      </p>
+
+      <h2 data-i18n="privH3">3. Permissions Used</h2>
+      <ul>
+        <li data-i18n="privPerm1"><strong>Host access (https://www.youtube.com/*):</strong> Required to display the “All replies” button next to YouTube comments and to fetch comment thread trees directly from YouTube on your device.</li>
+        <li data-i18n="privPerm2"><strong>activeTab &amp; scripting:</strong> Used only when you open the Extension from a YouTube tab or initiate a comment fetch so the Extension can read the active video/comment URL and communicate with the YouTube tab.</li>
+        <li data-i18n="privPerm3"><strong>storage:</strong> Used exclusively to save your local interface preferences (language, dark/light theme, and whether the “All replies” button is shown on YouTube).</li>
+      </ul>
+
+      <h2 data-i18n="privH4">4. User Exports &amp; External Links</h2>
+      <p data-i18n="privP4">
+        When you click “Save HTML” or “Copy text”, files and clipboard text are generated entirely on your device. The Extension interface also includes optional links to contact the developer by e-mail and an optional external donation link; clicking external links is completely voluntary.
+      </p>
+
+      <h2 data-i18n="privH5">5. Contact</h2>
+      <p data-i18n="privP5">
+        If you have any questions about this Privacy Policy or the Extension, please contact the developer at: gimrock@outlook.com
+      </p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerNote">
+        Hidden Replies &amp; Comments Tree for YouTube — Independent browser extension. Not affiliated with YouTube or Google.
+      </span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="donate.html" data-i18n="navDonate">Donate</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hidden Replies &amp; Comments Tree for YouTube</title>
+  <meta
+    name="description"
+    content="Chrome extension that shows all hidden replies on YouTube and displays the full comment tree with easy filtering and export."
+  />
+  <link rel="icon" type="image/png" href="images/icon128.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="images/icon128.png" alt="Logo" />
+        <span>Hidden Replies &amp; Comments Tree for YouTube</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#screenshots" data-i18n="navScreens">Screenshots</a>
+        <a href="#how-it-works" data-i18n="navHow">How it works</a>
+        <a href="privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+        <a href="donate.html" data-i18n="navDonate">Donate</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge" data-i18n="heroBadge">
+          See hidden YouTube replies in 1 click
+        </div>
+        <h1 data-i18n="heroTitle">
+          See All Hidden Replies &amp; Full Comment Threads on YouTube
+        </h1>
+        <p class="hero-sub" data-i18n="heroSub">
+          Ever noticed that YouTube doesn't show your reply or someone else's? Sometimes YouTube's algorithms hide certain replies even though they are still there — and finding them manually means switching sort modes and scrolling for ages. With this extension, you don't have to waste time anymore: see every reply left in the thread, jump straight to any comment, or filter and copy only what you need.
+        </p>
+
+        <div class="hero-cta">
+          <a id="storeCtaBtn" class="btn btn-primary" href="#how-it-works" data-i18n="heroCtaStore">
+            Chrome Web Store (Coming Soon)
+          </a>
+          <a class="btn btn-donate" href="donate.html" data-i18n="heroCtaDonate">
+            ☕ Support the Developer
+          </a>
+          <a class="btn btn-secondary" href="privacy.html" data-i18n="heroCtaPrivacy">
+            Privacy Policy
+          </a>
+        </div>
+
+        <div class="hero-note" data-i18n="heroNote">
+          Works locally in your browser • No YouTube API key required • No ads or tracking
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="featHeading">Everything You Need to Read Long Threads</h2>
+          <p data-i18n="featSub">
+            Built for people who actually read YouTube discussions and don't want to miss hidden replies.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon amber">👁️</div>
+            <h3 data-i18n="f1Title">Uncovers Replies Hidden by YouTube</h3>
+            <p data-i18n="f1Desc">
+              Instantly loads the entire thread, including replies that YouTube hides by default. Hidden comments are highlighted so you spot them right away.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🌿</div>
+            <h3 data-i18n="f2Title">Clear Reply Tree</h3>
+            <p data-i18n="f2Desc">
+              Displays the conversation as an easy-to-read tree with reply lines, so you can always tell who replied to whom and collapse long branches.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3 data-i18n="f3Title">“All replies” Button Right on YouTube</h3>
+            <p data-i18n="f3Desc">
+              Click “All replies” next to the Reply button under any YouTube comment, or paste a comment link manually. You can turn this button off anytime.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">👥</div>
+            <h3 data-i18n="f4Title">Filter Authors &amp; Hide Specific Comments</h3>
+            <p data-i18n="f4Desc">
+              Uncheck participants you don't want to see, isolate a single author, search by keyword, or hide individual replies with the eye icon (Shift+click to select a range).
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🤖</div>
+            <h3 data-i18n="f5Title">Copy for AI &amp; Save as HTML</h3>
+            <p data-i18n="f5Desc">
+              Copy the cleaned-up discussion in one click to paste into ChatGPT or any AI for a quick summary, or save the whole thread as an offline HTML page.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3 data-i18n="f6Title">Light/Dark Theme &amp; Clean Reading</h3>
+            <p data-i18n="f6Desc">
+              Switch between Light and Dark themes and English/Russian UI, jump directly to any comment or video timecode, and hide timestamps or like counts when you want a cleaner view.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="shotsHeading">Screenshots</h2>
+          <p data-i18n="shotsSub">Click any screenshot to enlarge.</p>
+        </div>
+
+        <div class="shots-grid">
+          <figure class="shot-card">
+            <div class="shot-media">
+              <img src="images/screen-1.png" alt="Full tree with hidden replies highlighted" />
+              <div class="shot-placeholder">
+                Put <strong>images/screen-1.png</strong> here (1280×800)
+              </div>
+            </div>
+            <figcaption class="shot-caption">
+              <strong data-i18n="s1Title">Full Tree &amp; Hidden Replies</strong>
+              <span data-i18n="s1Desc">Replies hidden by YouTube are highlighted alongside the author filter panel.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="shot-media">
+              <img src="images/screen-2.png" alt="All replies button integrated into YouTube" />
+              <div class="shot-placeholder">
+                Put <strong>images/screen-2.png</strong> here (1280×800)
+              </div>
+            </div>
+            <figcaption class="shot-caption">
+              <strong data-i18n="s2Title">Launch Straight from YouTube</strong>
+              <span data-i18n="s2Desc">The “All replies” button sits right next to Reply under comments.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="shot-media">
+              <img src="images/screen-3.png" alt="Light theme and selective comment hiding" />
+              <div class="shot-placeholder">
+                Put <strong>images/screen-3.png</strong> here (1280×800)
+              </div>
+            </div>
+            <figcaption class="shot-caption">
+              <strong data-i18n="s3Title">Light Theme &amp; Selective Hiding</strong>
+              <span data-i18n="s3Desc">Hide individual comments with the eye icon (or Shift+click) before exporting.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="howHeading">How It Works</h2>
+          <p data-i18n="howSub">Three simple steps — no API keys or external servers.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="st1Title">Open Any Comment Thread</h3>
+            <p data-i18n="st1Desc">
+              Click “All replies” under a comment on YouTube, or copy a comment's link (by clicking its timestamp) and paste it into the extension.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="st2Title">The Extension Loads Every Reply</h3>
+            <p data-i18n="st2Desc">
+              It fetches the complete thread directly inside your browser, including replies hidden from the default view.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="st3Title">Read, Filter &amp; Save</h3>
+            <p data-i18n="st3Desc">
+              Jump to any reply on YouTube, hide what you don't need, copy text for AI, or save an HTML copy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="trust-banner">
+          <div>
+            <h3 data-i18n="trustTitle">Privacy First &amp; Direct Developer Contact</h3>
+            <p data-i18n="trustDesc">
+              This extension does not collect analytics, track browsing history, or send your YouTube data to any external server. All settings stay locally in your browser.
+            </p>
+            <div class="contact-box">
+              <span data-i18n="contactPrefix">Developer e-mail:</span>
+              <code class="email-pill">gimrock@outlook.com</code>
+              <button id="siteCopyEmailBtn" type="button" class="copy-mini-btn" data-i18n="copyBtn">Copy</button>
+              <span id="siteCopyToast" class="copy-toast" data-i18n="copiedToast">E-mail copied!</span>
+            </div>
+          </div>
+
+          <div>
+            <a class="btn btn-secondary" href="privacy.html" data-i18n="readPrivacy">Read Privacy Policy →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerNote">
+        Hidden Replies &amp; Comments Tree for YouTube — Independent browser extension. Not affiliated with YouTube or Google.
+      </span>
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+        <a href="donate.html" data-i18n="navDonate">Donate</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
