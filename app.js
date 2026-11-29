@@ -1,7 +1,7 @@
 // 1. Когда опубликуете расширение в Chrome Web Store — вставьте сюда ссылку вместо ""
 const CHROME_STORE_URL = "";
 // 2. Когда пройдёте модерацию на Lava.top — вставьте сюда ссылку вида "https://app.lava.top/en/ВАШ_НИК?currency=USD"
-const LAVA_DONATE_URL = "";
+const LAVA_DONATE_URL = "https://app.lava.top/products/55a11aff-39be-4dcb-ae22-1d0eeb586a23/7bb54e90-47ae-4d47-8e89-6d0846036e00?currency=USD";
 
 const SITE_I18N = {
   en: {
