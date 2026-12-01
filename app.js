@@ -93,7 +93,6 @@ const SITE_I18N = {
     privH5: "5. Contact",
     privP5:
       "If you have any questions about this Privacy Policy or the Extension, please contact the developer at: gimrock@outlook.com",
-    donBadge: "Support Development",
     donTitle: "Support the Developer",
     donDesc:
       "Hidden Replies & Comments Tree for YouTube is completely free and ad-free. If this extension saves you time or helped uncover hidden replies, you can support future updates.",
@@ -190,7 +189,6 @@ const SITE_I18N = {
     privH5: "5. Контакты",
     privP5:
       "По любым вопросам, связанным с приватностью или работой расширения, пишите разработчику: gimrock@outlook.com",
-    donBadge: "Поддержка проекта",
     donTitle: "Поддержать разработчика",
     donDesc:
       "Расширение Hidden Replies & Comments Tree for YouTube полностью бесплатно и без рекламы. Если оно экономит вам время или помогло увидеть скрытые ответы, вы можете поддержать дальнейшие обновления.",
