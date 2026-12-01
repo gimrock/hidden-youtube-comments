@@ -1,5 +1,5 @@
 // 1. Когда опубликуете расширение в Chrome Web Store — вставьте сюда ссылку вместо ""
-const CHROME_STORE_URL = "";
+const CHROME_STORE_URL = "https://chromewebstore.google.com/detail/hidden-replies-comments-t/dmkoomajngkjfllnnkodikbonpnlhdlh?hl=en";
 // 2. Когда пройдёте модерацию на Lava.top — вставьте сюда ссылку вида "https://app.lava.top/en/ВАШ_НИК?currency=USD"
 const LAVA_DONATE_URL = "https://app.lava.top/products/55a11aff-39be-4dcb-ae22-1d0eeb586a23/7bb54e90-47ae-4d47-8e89-6d0846036e00?currency=USD";
 
