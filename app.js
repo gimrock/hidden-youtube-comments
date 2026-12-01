@@ -97,7 +97,7 @@ const SITE_I18N = {
     donTitle: "Support the Developer",
     donDesc:
       "Hidden Replies & Comments Tree for YouTube is completely free and ad-free. If this extension saves you time or helped uncover hidden replies, you can support future updates.",
-    donCta: "☕ Donate via Lava.top",
+    donCta: "☕ Donate",
     donPending:
       "The donation link is not connected yet — it will start working right after Lava.top moderation is complete.",
   },
@@ -194,7 +194,7 @@ const SITE_I18N = {
     donTitle: "Поддержать разработчика",
     donDesc:
       "Расширение Hidden Replies & Comments Tree for YouTube полностью бесплатно и без рекламы. Если оно экономит вам время или помогло увидеть скрытые ответы, вы можете поддержать дальнейшие обновления.",
-    donCta: "☕ Поддержать через Lava.top",
+    donCta: "☕ Отправить донат",
     donPending:
       "Ссылка на Lava.top пока не вписана — она заработает сразу после прохождения модерации и добавления ссылки в app.js.",
   },
